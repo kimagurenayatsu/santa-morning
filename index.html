@@ -43,22 +43,30 @@
         <p id="room-subtitle" class="sub-text">好きな場所をひとつタッチしてね</p>
       </header>
 
-      <div class="room-stage" aria-label="クリスマスの朝のリビング">
-        <img id="room-bg" class="scene-bg" src="assets/scenes/room.webp" alt="" aria-hidden="true" />
-        <div class="room-scrim"></div>
-        <button class="hotspot" data-place="tree" style="left: 24%; top: 44%;">
-          <span class="hotspot-label">クリスマスツリーの下</span>
-        </button>
-        <button class="hotspot" data-place="stocking" style="left: 74%; top: 24%;">
-          <span class="hotspot-label">ドアノブに掛けた靴下</span>
-        </button>
-        <button class="hotspot" data-place="table" style="left: 50%; top: 84%;">
-          <span class="hotspot-label">クッキーを置いたテーブル</span>
-        </button>
-        <button class="hotspot" data-place="window" style="left: 43%; top: 26%;">
+      <div class="room-map" id="room-map">
+        <svg id="callout-lines" class="callout-lines" aria-hidden="true"></svg>
+        <div class="room-stage" aria-label="クリスマスの朝のリビング">
+          <img id="room-bg" class="scene-bg" src="assets/scenes/room.webp" alt="" aria-hidden="true" />
+          <div class="room-scrim"></div>
+          <span class="spot-dot" data-place="tree" style="left: 17%; top: 58%;"></span>
+          <span class="spot-dot" data-place="window" style="left: 43%; top: 38%;"></span>
+          <span class="spot-dot" data-place="table" style="left: 48%; top: 66%;"></span>
+          <span class="spot-dot" data-place="chair" style="left: 82%; top: 64%;"></span>
+          <span class="spot-dot" data-place="stocking" style="left: 93%; top: 42%;"></span>
+        </div>
+        <button class="hotspot callout-btn" data-place="window" style="left: 43%; top: 2px;">
           <span class="hotspot-label">雪の見える窓辺</span>
         </button>
-        <button class="hotspot" data-place="chair" style="left: 76%; top: 66%;">
+        <button class="hotspot callout-btn" data-place="stocking" style="left: 76%; top: 2px;">
+          <span class="hotspot-label">ドアノブに掛けた靴下</span>
+        </button>
+        <button class="hotspot callout-btn" data-place="tree" style="left: 20%; bottom: 46px;">
+          <span class="hotspot-label">クリスマスツリーの下</span>
+        </button>
+        <button class="hotspot callout-btn" data-place="table" style="left: 52%; bottom: 46px;">
+          <span class="hotspot-label">クッキーを置いたテーブル</span>
+        </button>
+        <button class="hotspot callout-btn" data-place="chair" style="left: 78%; bottom: 2px;">
           <span class="hotspot-label">暖炉の前の椅子</span>
         </button>
       </div>

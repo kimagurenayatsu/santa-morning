@@ -221,6 +221,55 @@ body {
   text-align: center;
 }
 
+/* 部屋マップ：ポチ＋リーダーライン＋外側ボタン */
+.room-map {
+  position: relative;
+  padding: 38px 0 84px;
+}
+
+.callout-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.callout-line {
+  stroke: #c69f59;
+  stroke-width: 2;
+  stroke-dasharray: 0.1 6;
+  stroke-linecap: round;
+}
+
+.spot-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: #f6efe2;
+  border: 2.5px solid var(--gold);
+  box-shadow: 0 0 0 3px rgba(198, 159, 89, 0.35), 0 1px 6px rgba(0, 0, 0, 0.35);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.spot-dot.selected {
+  background: var(--gold);
+}
+
+.callout-btn {
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.callout-btn:hover,
+.callout-btn.selected {
+  transform: translateX(-50%) scale(1.06);
+}
+
 /* ④ 質問画面 */
 .quiz-header {
   display: flex;

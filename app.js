@@ -74,6 +74,34 @@ function showScreen(id) {
   document.querySelectorAll(".screen").forEach((el) => el.classList.remove("active"));
   $(id).classList.add("active");
   window.scrollTo({ top: 0, behavior: "smooth" });
+  if (id === "screen-room") requestAnimationFrame(drawCallouts);
+}
+
+// 部屋マップ：各スポットのポチから外側のボタンへリーダーラインを引く
+function drawCallouts() {
+  const map = $("room-map");
+  const svg = $("callout-lines");
+  if (!map || !svg) return;
+  const mapRect = map.getBoundingClientRect();
+  if (mapRect.width === 0) return;
+  svg.setAttribute("viewBox", `0 0 ${map.clientWidth} ${map.clientHeight}`);
+  svg.innerHTML = "";
+  document.querySelectorAll(".spot-dot").forEach((dot) => {
+    const place = dot.dataset.place;
+    const btn = document.querySelector(`.hotspot[data-place="${place}"]`);
+    if (!btn) return;
+    const d = dot.getBoundingClientRect();
+    const b = btn.getBoundingClientRect();
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    line.setAttribute("x1", d.left + d.width / 2 - mapRect.left);
+    line.setAttribute("y1", d.top + d.height / 2 - mapRect.top);
+    line.setAttribute("x2", b.left + b.width / 2 - mapRect.left);
+    line.setAttribute("y2", b.top + b.height / 2 - mapRect.top);
+    line.setAttribute("class", "callout-line");
+    line.dataset.place = place;
+    if (btn.classList.contains("hidden")) line.classList.add("hidden");
+    svg.appendChild(line);
+  });
 }
 
 function shuffle(arr) {
@@ -113,8 +141,24 @@ function bindEvents() {
       document.querySelectorAll(".hotspot").forEach((h) => h.classList.remove("selected"));
       btn.classList.add("selected");
       state.selectedPlace = btn.dataset.place;
+      document.querySelectorAll(".spot-dot").forEach((d) =>
+        d.classList.toggle("selected", d.dataset.place === state.selectedPlace)
+      );
       $("btn-start-quiz").disabled = false;
     });
+  });
+
+  // ポチをタッチしても選べるようにする
+  document.querySelectorAll(".spot-dot").forEach((dot) => {
+    dot.addEventListener("click", () => {
+      if (state.isReturnToRoom) return;
+      const btn = document.querySelector(`.hotspot[data-place="${dot.dataset.place}"]`);
+      if (btn) btn.click();
+    });
+  });
+
+  window.addEventListener("resize", () => {
+    if ($("screen-room").classList.contains("active")) drawCallouts();
   });
 
   // 質問スタート
@@ -321,6 +365,15 @@ function finishQuizAndReturnToRoom() {
       h.classList.add("hidden");
     }
   });
+  document.querySelectorAll(".spot-dot").forEach((d) => {
+    if (d.dataset.place === state.selectedPlace) {
+      d.classList.remove("hidden");
+      d.classList.add("selected");
+    } else {
+      d.classList.add("hidden");
+    }
+  });
+  requestAnimationFrame(drawCallouts);
 
   showScreen("screen-room");
 }
@@ -535,6 +588,7 @@ function resetGame() {
   $("btn-start-quiz").disabled = true;
   $("btn-open-gift").classList.add("hidden");
   document.querySelectorAll(".hotspot").forEach((h) => h.classList.remove("selected", "has-gift", "hidden"));
+  document.querySelectorAll(".spot-dot").forEach((d) => d.classList.remove("selected", "hidden"));
   showScreen("screen-cover");
 }
 
