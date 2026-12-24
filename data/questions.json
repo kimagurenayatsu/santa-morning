@@ -1,0 +1,2869 @@
+[
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "甘い香りがもれてくる、灯りのともったパン屋さん",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "誰も踏んでいない新雪が続く、星降る森の入り口",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "F001",
+    "image": "assets/questions/F001.webp",
+    "sceneLabel": "雪の石畳、パン屋さんの灯りと星降る森",
+    "text": "真夜中の散歩道。あなたはどちらへ足を向ける？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "昔の誰かが大切にしまっていた手紙の束",
+        "scores": {
+          "akari": 1,
+          "inori": 1
+        }
+      },
+      {
+        "label": "まだ誰も見たことがない島の古地図",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "F002",
+    "image": "assets/questions/F002.webp",
+    "sceneLabel": "古い屋根裏部屋に並ぶ鍵と地図",
+    "text": "屋根裏部屋で見つけたのは、どちらの箱？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "湖面に静かに映る、ひとつの大きな満月",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "対岸の小さな町にともる、あたたかい窓の灯り",
+        "scores": {
+          "akari": 2
+        }
+      }
+    ],
+    "id": "F003",
+    "image": "assets/questions/F003.webp",
+    "sceneLabel": "凍った湖と、岸辺に停まった小舟",
+    "text": "月明かりに照らされた湖のほとり。最初に目に入るのは？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "目的地は決めず、気に入った駅でふらりと降りる旅",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "ずっと会いたかった人に手紙を届けに行く旅",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      }
+    ],
+    "id": "F004",
+    "image": "assets/questions/F004.webp",
+    "sceneLabel": "雪の降る駅のホームと蒸気機関車",
+    "text": "真夜中の夜行列車に乗るなら、どんな旅がしたい？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "小さな森の動物が、おすそ分けを届けに来た跡",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "サンタさんのトナカイが、寄り道して遊んだ跡",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F005",
+    "image": "assets/questions/F005.webp",
+    "sceneLabel": "雪の中で見つけた不思議なふたつの足跡",
+    "text": "朝の庭に、知らない足跡が続いていた。誰のものだと思う？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "薪（まき）を足して、火が消えないように整える",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "窓の外の雪を眺めながら、温かいスープを待つ",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F006",
+    "image": "assets/questions/F006.webp",
+    "sceneLabel": "暖炉のある山小屋の扉",
+    "text": "吹雪の森で小さな山小屋を見つけた。まず何をする？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "昨日までの自分をそっとねぎらいたくなる",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "新しい一日がどんな魔法を運んでくるか楽しみになる",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F007",
+    "image": "assets/questions/F007.webp",
+    "sceneLabel": "石造りの時計塔の広場",
+    "text": "午前0時を告げる鐘が鳴ったとき、どんな気持ちになる？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "遠い国へ向かう大きな帆船",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "誰かをそっと見守る白い翼",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F008",
+    "image": "assets/questions/F008.webp",
+    "sceneLabel": "空に浮かぶふたつの雲",
+    "text": "冬の夕暮れ、空に不思議な雲を見つけた。何に見える？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "大切な人たちへ「いつもありがとう」と書く",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "未来の自分へ「ちゃんと夢を覚えてる？」と書く",
+        "scores": {
+          "inori": 1,
+          "shin": 1
+        }
+      }
+    ],
+    "id": "F009",
+    "image": "assets/questions/F009.webp",
+    "sceneLabel": "赤いポストと雪道",
+    "text": "一度だけ届く「未来への手紙」を書けるとしたら？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "さっそく階段を上がって、珍しい本を探してみる",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "まずは今手に取っている一冊をじっくり読み終える",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F010",
+    "image": "assets/questions/F010.webp",
+    "sceneLabel": "古びた本屋の奥にある秘密の階段",
+    "text": "本屋の店主が「奥の部屋も見ていいよ」と言ってくれた。どうする？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "手元の小さなランタンの、あたたかい光",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      },
+      {
+        "label": "「きっと向こう側に晴れた空がある」という直感",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F011",
+    "image": "assets/questions/F011.webp",
+    "sceneLabel": "ランタンの並ぶ石橋",
+    "text": "霧の立ちこめる石橋を渡るとき、頼りにするものは？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "疲れた人の心を温める、金色のひとしずく",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "迷ったときに風向きを教えてくれる、蒼いひとしずく",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "F012",
+    "image": "assets/questions/F012.webp",
+    "sceneLabel": "森の入り口に置かれたふたつの小瓶",
+    "text": "魔法の小瓶をひとつだけ持っていけるなら？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "どんな嵐の夜も、決まった時間に灯りをともすこと",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "海を眺める静かな時間を、毎日ゆっくり味わうこと",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F013",
+    "image": "assets/questions/F013.webp",
+    "sceneLabel": "丘の上の小さな灯台",
+    "text": "あなたが灯台守（とうだいもり）になったら、いちばん大事にしたいことは？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "驚かせないように息を整え、静かに同じ景色を見る",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "どこから来たのか、小声で話しかけてみる",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "F014",
+    "image": "assets/questions/F014.webp",
+    "sceneLabel": "雪の森で出会った小さな白いフクロウ",
+    "text": "白いフクロウが、あなたの肩にそっと止まった。どうする？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "遠くから聞こえてくる、ハンドベルのやさしい響き",
+        "scores": {
+          "inori": 2
+        }
+      },
+      {
+        "label": "人々の笑い声と、カップが触れ合うあたたかい音",
+        "scores": {
+          "akari": 2
+        }
+      }
+    ],
+    "id": "F015",
+    "image": "assets/questions/F015.webp",
+    "sceneLabel": "キャンディやオーナメントが揺れる夜の市場",
+    "text": "クリスマスマーケットで、いちばん心が弾む音は？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "子どもの頃を思い出す、やさしい子守唄",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "まだ見ぬ旅立ちを祝福するような、軽やかなワルツ",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "F016",
+    "image": "assets/questions/F016.webp",
+    "sceneLabel": "雪に埋もれた古い木箱",
+    "text": "木箱の中から、小さなオルゴールが出てきた。どんな曲だと思う？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "大切なみんなが、穏やかで温かい冬を過ごせますように",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "自分の信じた道を、これからもまっすぐ歩けますように",
+        "scores": {
+          "shin": 2
+        }
+      }
+    ],
+    "id": "F017",
+    "image": "assets/questions/F017.webp",
+    "sceneLabel": "雪の積もった小さな教会と鐘",
+    "text": "ひとつだけ願いごとを鐘に託すなら？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "いちばん前で、次に現れる景色をワクワクしながら見る",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "後ろの席で、通り過ぎた町の灯りをゆっくり振り返る",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F018",
+    "image": "assets/questions/F018.webp",
+    "sceneLabel": "夜の運河に浮かぶゴンドラ",
+    "text": "冬の運河を小舟で進むなら、どちらの席に座る？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "ガラス越しのやわらかな光と、静かな空気",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "寒さに負けずに咲いている、小さな白い花",
+        "scores": {
+          "inori": 1,
+          "shin": 1
+        }
+      }
+    ],
+    "id": "F019",
+    "image": "assets/questions/F019.webp",
+    "sceneLabel": "ガラス温室に咲く冬の花",
+    "text": "雪の日に見つけたガラスの温室。いちばん心に残ったのは？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "その人にぴったりの贈り物を一緒に選ぶ係",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "夜空のルートを考えて、そりを案内する係",
+        "scores": {
+          "shin": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "F020",
+    "image": "assets/questions/F020.webp",
+    "sceneLabel": "星屑の降る煙突の屋根",
+    "text": "もし一晩だけサンタさんの手伝いをするなら、どの役がいい？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "しっかり踏み固められた、安心感のある石の道",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "落ち葉がふかふか積もった、静かな木の道",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F021",
+    "image": "assets/questions/F021.webp",
+    "sceneLabel": "分かれ道に立つ古い木製の標識",
+    "text": "地図に載っていない分かれ道。どちらを選ぶ？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "いつか行ってみたい、知らない町の物語",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "今日あった、ちょっとうれしかった小さな出来事",
+        "scores": {
+          "akari": 2
+        }
+      }
+    ],
+    "id": "F022",
+    "image": "assets/questions/F022.webp",
+    "sceneLabel": "窓辺に置かれた羽ペンとインク瓶",
+    "text": "魔法の羽ペンが手に入った。最初に何を書く？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "丁寧に結ばれたリボンの手触りや香り",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "中にどんな驚きのものが隠れているかというワクワク感",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "F023",
+    "image": "assets/questions/F023.webp",
+    "sceneLabel": "赤と緑のリボンが結ばれた小包",
+    "text": "届いたばかりの小さな包み。開ける前に、まず気になるのは？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "「あ、誰かと一緒に見られたらよかったな」",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "「きっと、いいことが待っている気がする」",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F024",
+    "image": "assets/questions/F024.webp",
+    "sceneLabel": "夜空を渡る流れ星と雪山",
+    "text": "一瞬だけ流れ星が見えた。そのとき心に浮かんだのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "大切な人たちと笑い合っている、幸せな夜に",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "ひとりでゆっくり本を読んだり、考えごとをしたい朝に",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F025",
+    "image": "assets/questions/F025.webp",
+    "sceneLabel": "古びた時計屋のショーウィンドウ",
+    "text": "時を止められる時計があったら、どんなときに使いたい？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "シナモンが香る、あたたかいりんごのお茶",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "まだ飲んだことのない、青いハーブのお茶",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "お気に入りのカップに入った、いつもの紅茶",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "湯気がゆらゆら揺れる、静かな白湯（さゆ）",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F026",
+    "image": "assets/questions/F026.webp",
+    "sceneLabel": "森の奥の小さなティーハウス",
+    "text": "森のお茶会で、最初に手に取るのはどれ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "少しすり減った、あたたかみのある銅の鍵",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      },
+      {
+        "label": "翼の模様が彫られた、軽やかな銀の鍵",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "飾り気のない、静かに光る木の鍵",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "星の飾りがついた、小さな金の鍵",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F027",
+    "image": "assets/questions/F027.webp",
+    "sceneLabel": "4つの色の鍵が並んだ木箱",
+    "text": "小さな木箱に入っていた鍵。直感で選ぶなら？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "家々の煙突から立ちのぼる、あたたかい煙",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "村の外へまっすぐ続く、長い並木道",
+        "scores": {
+          "shin": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "音が吸い込まれていくような、真っ白な広場",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "教会の窓からこぼれる、ステンドグラスの光",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F028",
+    "image": "assets/questions/F028.webp",
+    "sceneLabel": "雪国の小さな村の夕方",
+    "text": "雪の村で、いちばん心に残る景色はどれ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "誰かの悲しい気持ちを、そっと和らげる力",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "どんな風にも折れない、静かな心の強さ",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "行きたい場所へ一瞬で旅ができる羽",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "見えない希望や小さな奇跡を見つける目",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F029",
+    "image": "assets/questions/F029.webp",
+    "sceneLabel": "妖精が落としていった4つの道具",
+    "text": "物語の登場人物になれるとしたら、どんな力を持ちたい？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "「世界のおいしいパンとお菓子の歴史」",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "「まだ誰も歩いていない道の手帖」",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "「昔からずっと大切にされてきた約束」",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "「星と夢が交わる夜の童話集」",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F030",
+    "image": "assets/questions/F030.webp",
+    "sceneLabel": "古い図書館の4つの棚",
+    "text": "魔法の図書館で、最初に開いてみたい棚は？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "温かい灯りが並んだ、石畳の小さな路地",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "遠くの港と、白い帆の船が見える海辺",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "誰もいない雪の草原と、静かな水平線",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "無数の星が瞬いている、高い山の上の空",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F031",
+    "image": "assets/questions/F031.webp",
+    "sceneLabel": "4つの窓から見える冬の景色",
+    "text": "今夜、自分の部屋の窓にしたい景色はどれ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "はちみつの甘い香りがする、赤いキャンドル",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "森の木のような落ち着いた香りの、深い緑のキャンドル",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "さっぱりした風の香りの、淡いブルーのキャンドル",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "ほんのり光がきらめく、金色のキャンドル",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F032",
+    "image": "assets/questions/F032.webp",
+    "sceneLabel": "テーブルに置かれた4つのキャンドル",
+    "text": "今夜、火を灯すならどのキャンドル？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "見る人の心をほっとさせる、まるい小さな花",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "雪の下でもじっと春を待つ、丈夫な花",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "風に合わせて軽やかに揺れる、背の高い花",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "夜になるとほのかに光る、不思議な青い花",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F033",
+    "image": "assets/questions/F033.webp",
+    "sceneLabel": "お城の庭に咲く4つの花",
+    "text": "庭のいちばん目立つ場所に植えるなら、どの花？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "誰かと分け合える、あたたかい焼き菓子",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "道に迷わないための、丈夫なコンパス",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "途中で見た景色を描く、まっ白なスケッチブック",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "おばあちゃんからもらった、小さな星のお守り",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F034",
+    "image": "assets/questions/F034.webp",
+    "sceneLabel": "旅立ちの朝、リュックに詰める4つの品",
+    "text": "物語の旅に出かけるとき、いちばん忘れたくないのは？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "木造の部屋にやさしく響く、アコースティックギター",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "低くゆったりと心を支える、チェロの音色",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "遠い空へ吸い込まれていくような、フルートの音色",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "きらきらと星が降るような、ハープの音色",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F035",
+    "image": "assets/questions/F035.webp",
+    "sceneLabel": "森の楽器店に並ぶ4つの楽器",
+    "text": "冬の夜に聴きたい音色はどれ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "リースの飾られた、あたたかい木の扉",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "重厚な飾り金具がついた、しっかりした鉄の扉",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "少しだけ隙間が開いていて、風が吹き込む扉",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "月の模様が彫られた、静かな白塗りの扉",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F036",
+    "image": "assets/questions/F036.webp",
+    "sceneLabel": "4つの扉が並んだ静かな廊下",
+    "text": "直感で「開けてみたい」と思う扉はどれ？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "リボンを結んで、贈り物をきれいに包む机",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "木の玩具を丁寧に削って、丈夫に仕上げる机",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "世界中の地図を広げて、新しい町を探す机",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "届いた手紙を読みながら、物語を思い浮かべる机",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F037",
+    "image": "assets/questions/F037.webp",
+    "sceneLabel": "サンタさんの工房の4つの作業台",
+    "text": "工房で過ごすなら、どの机で作業をしてみたい？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "ふかふかの尻尾で温めてくれそうな、赤いキツネ",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "落ち着いた歩みで頼りになる、大きなトナカイ",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "高い枝から遠くを見渡せる、小さなコマドリ",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "黙ってそばを歩いてくれる、静かな白いオオカミ",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F038",
+    "image": "assets/questions/F038.webp",
+    "sceneLabel": "雪の森の4つの案内人",
+    "text": "森の奥まで案内してくれるとしたら、どの動物にお願いする？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "焼きたてのジンジャークッキーとバニラの香り",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "もみの木と、乾いた薪の落ち着いた香り",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "雪が降る直前の、澄み切った冷たい空気",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "オレンジピールとクローブの、少し不思議な香り",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "F039",
+    "image": "assets/questions/F039.webp",
+    "sceneLabel": "4つの冬の匂いが漂う小部屋",
+    "text": "童話の1ページに匂いをつけられるなら、どれを選ぶ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "溶けないうちに誰かにも見せてあげたい",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "なんて整っていて、きれいな形なんだろう",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "どこから旅してここまで来たんだろう",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "消えてしまう一瞬だからこそ、愛おしいな",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F040",
+    "image": "assets/questions/F040.webp",
+    "sceneLabel": "空から降ってくる4つの雪の結晶",
+    "text": "手のひらに舞い降りた雪の結晶。どんな気持ちになる？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "いつもお茶のいい香りがする、にぎやかなパン屋の上",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "厚い石の壁で風から守ってくれる、頑丈な山小屋",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "窓が多くて毎日ちがう景色が見える、塔の上の部屋",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "森の奥で誰にも邪魔されない、小さな木の家",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F041",
+    "image": "assets/questions/F041.webp",
+    "sceneLabel": "丘の上に建つ4つの小さな家",
+    "text": "ひと冬だけ暮らせるなら、どんな家がいい？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "片方だけの、赤い手編みの手袋",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "きちんとした字で名前が書かれた、古い懐中時計",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "消印がかすれた、外国からの絵はがき",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "月の絵が描かれた、銀色のしおり",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F042",
+    "image": "assets/questions/F042.webp",
+    "sceneLabel": "真夜中の街角で見つけた4つの落とし物",
+    "text": "帰り道で見つけた落とし物。いちばん気になるのは？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "りんごみたいな、あたたかい赤",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "深い森を思わせる、落ち着いたモスグリーン",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "冬の朝焼けみたいな、淡い空色",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "星屑を混ぜたような、やさしいクリーム色",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F043",
+    "image": "assets/questions/F043.webp",
+    "sceneLabel": "4つの色の毛糸玉",
+    "text": "魔法のマフラーを編むなら、どの色の毛糸を選ぶ？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "『雪の夜の、いちばん温かいスープ』",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "『小さな灯台守の、変わらぬ毎日』",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "『風が教えてくれた、遠い町の名前』",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "『窓辺で待つ、まだ見ぬ春の物語』",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F044",
+    "image": "assets/questions/F044.webp",
+    "sceneLabel": "4つの表紙が並んだ絵本",
+    "text": "寝る前に読む一冊を選ぶなら、どのタイトル？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "誰かの家の窓から漏れる、オレンジ色の灯り",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "ずっと同じ場所で燃え続ける、暖炉の火",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "夜空で進む方角を教えてくれる、北極星",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "雪を静かに照らす、やわらかな月あかり",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F045",
+    "image": "assets/questions/F045.webp",
+    "sceneLabel": "クリスマスの森に集まった4つの灯り",
+    "text": "暗闇でいちばん心強く感じる光はどれ？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "乗客みんなでお茶を楽しめる、あたたかい客船",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "どんな波にも揺るがない、丈夫な木造船",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "風を受けて軽やかに進む、白いヨット",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "静かに霧の中を滑っていく、小さな手漕ぎ舟",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "F046",
+    "image": "assets/questions/F046.webp",
+    "sceneLabel": "古い港に停泊する4つの船",
+    "text": "冬の朝、港から出航するとしたら、どの船に乗る？",
+    "type": "action"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "ハートの形をした、やさしい甘さのクッキー",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "昔から変わらない、四角いバタークッキー",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "飛行機や帆船の形をした、珍しいクッキー",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "三日月や星の形をした、粉砂糖のクッキー",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F047",
+    "image": "assets/questions/F047.webp",
+    "sceneLabel": "4つの形をしたクッキー缶",
+    "text": "お菓子屋さんの棚で、思わず手に取るのは？",
+    "type": "sense"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "触れるとほんのり温かい、茶色の羽",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "真っ直ぐで芯のしっかりした、黒い羽",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "光にかざすと虹色に変わる、軽い羽",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "雪のように静かに白い、柔らかな羽",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "F048",
+    "image": "assets/questions/F048.webp",
+    "sceneLabel": "朝の森に落ちている4つの羽",
+    "text": "不思議な鳥が落とした羽をひとつ拾うなら？",
+    "type": "intuition"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "あたたかな花びらが舞う、春のガラス玉",
+        "scores": {
+          "akari": 1,
+          "inori": 1
+        }
+      },
+      {
+        "label": "きらきらと風が光る、夏のガラス玉",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "穏やかな木漏れ日が揺れる、秋のガラス玉",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "静かに雪が積もり続ける、冬のガラス玉",
+        "scores": {
+          "shin": 2
+        }
+      }
+    ],
+    "id": "F049",
+    "image": "assets/questions/F049.webp",
+    "sceneLabel": "4つの季節を閉じ込めたガラス玉",
+    "text": "机に飾っておきたい、季節のガラス玉はどれ？",
+    "type": "value"
+  },
+  {
+    "category": "fantasy",
+    "choices": [
+      {
+        "label": "大切な人から届いた、短い手書きのメッセージ",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "毎日使える、シンプルでいい香りのハンドクリーム",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "どこか知らない町へ出かける、小さな切符",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "来年の自分へ向けた、小さな希望の種",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "F050",
+    "image": "assets/questions/F050.webp",
+    "sceneLabel": "クリスマスの朝に開く4つの小窓",
+    "text": "アドベントカレンダーの最後の窓を開けたら、何が入っていてほしい？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "焼きたてのパンや淹れたての紅茶の香りで起きる朝",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "誰にも急かされず、予定のない休日をゆっくり始める朝",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D001",
+    "image": "assets/questions/D001.webp",
+    "sceneLabel": "休日の朝、湯気の立つマグカップと冬の窓辺",
+    "text": "ふと心がほどけるのは、どちらの朝？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "いつもは通らない、知らない路地を歩いてみる",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "お気に入りのコンビニやパン屋さんに寄って真っ直ぐ帰る",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      }
+    ],
+    "id": "D002",
+    "image": "assets/questions/D002.webp",
+    "sceneLabel": "夕暮れの帰り道、少し遠回りできる並木道",
+    "text": "少しだけ時間に余裕がある帰り道。どうする？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "毎日使うたびに手に馴染む、丈夫な木の道具",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "見るたびに少しだけ物語を感じる、小さな絵はがき",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D003",
+    "image": "assets/questions/D003.webp",
+    "sceneLabel": "本棚と小さなデスク",
+    "text": "部屋に飾るなら、どちらの雑貨にひかれる？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "雲の隙間から差し込んでくる、やわらかな光",
+        "scores": {
+          "inori": 2
+        }
+      },
+      {
+        "label": "風に乗ってすうっと流れていく、白い雲",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D004",
+    "image": "assets/questions/D004.webp",
+    "sceneLabel": "雨上がりの舗道と水たまり",
+    "text": "雨上がりの空を見上げたとき、先に目が行くのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "あたたかいスープや飲み物を、両手で包み込む瞬間",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "お気に入りの毛布にくるまって、静かに目を閉じる瞬間",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D005",
+    "image": "assets/questions/D005.webp",
+    "sceneLabel": "湯気の立つマグカップと毛布",
+    "text": "寒い夜、いちばんほっとするのはどっち？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "これからやりたいことや、行ってみたい場所を書き出す",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "日々の記録や、忘れておきたくない言葉を丁寧に残す",
+        "scores": {
+          "shin": 2
+        }
+      }
+    ],
+    "id": "D006",
+    "image": "assets/questions/D006.webp",
+    "sceneLabel": "ノートとペンが置かれたカフェのテーブル",
+    "text": "新しいノートを買ったら、最初にどう使いたい？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "たわいもない話をしながら、一緒に笑い合えること",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "無理に話さなくても、同じ空間で落ち着いていられること",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D007",
+    "image": "assets/questions/D007.webp",
+    "sceneLabel": "友人との会話とテーブルのお菓子",
+    "text": "誰かと過ごす時間で、いちばんうれしいのは？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "誰かの「ありがとう」や笑顔に出会えた日",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "やるべきことをひとつずつ、ちゃんと終えられた日",
+        "scores": {
+          "shin": 2
+        }
+      }
+    ],
+    "id": "D008",
+    "image": "assets/questions/D008.webp",
+    "sceneLabel": "夕焼け色の窓辺とカーテン",
+    "text": "一日の終わり、ふと「いい日だったな」と思えるのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "店内の照明のあたたかさや、流れている音楽",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "メニューに載っている、見たことのない季節のドリンク",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "D009",
+    "image": "assets/questions/D009.webp",
+    "sceneLabel": "街の小さなカフェの入り口",
+    "text": "初めてのカフェに入るとき、いちばん気になるのは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "部屋の片付けや水やりなど、いつものリズムを整える",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "好きな映画や本の世界に、時間を忘れて入り込む",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D010",
+    "image": "assets/questions/D010.webp",
+    "sceneLabel": "窓のそばの観葉植物とジョウロ",
+    "text": "ちょっと疲れた週末、どんな過ごし方を選ぶ？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "相手が普段使えそうな、実用的で安心できるもの",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      },
+      {
+        "label": "「あ、これ似合いそう！」と心が動いた少し特別なもの",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D011",
+    "image": "assets/questions/D011.webp",
+    "sceneLabel": "電車の窓から見える夕方の街",
+    "text": "プレゼントを贈るとき、つい大事にしてしまうのは？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "頭の中がすっきりして、明日も大丈夫と思える",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "どこかで誰かも同じ空を見ている気がして、少しうれしい",
+        "scores": {
+          "akari": 1,
+          "inori": 1
+        }
+      }
+    ],
+    "id": "D012",
+    "image": "assets/questions/D012.webp",
+    "sceneLabel": "冬の夜のベランダと星空",
+    "text": "寝る前に窓を開けたら、冷たくて澄んだ空気が入ってきた。どう感じる？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "いつも買っている、安心感のある定番のパン",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "「期間限定」や「新作」と書かれた珍しいパン",
+        "scores": {
+          "tsubasa": 2
+        }
+      }
+    ],
+    "id": "D013",
+    "image": "assets/questions/D013.webp",
+    "sceneLabel": "朝のキッチンとトースト",
+    "text": "パン屋さんに並んでいると、思わず選んでしまうのは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "表紙のイラストやタイトルに、ふと目が留まった一冊",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "心がほっとするような、エッセイや暮らしの本",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D014",
+    "image": "assets/questions/D014.webp",
+    "sceneLabel": "本屋さんの平積みコーナー",
+    "text": "ふらりと立ち寄った本屋さん。手に取るのはどっち？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "きれいな空や、季節の花など心が動いた景色",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "おいしそうなごはんや、誰かとの楽しいひととき",
+        "scores": {
+          "akari": 2
+        }
+      }
+    ],
+    "id": "D015",
+    "image": "assets/questions/D015.webp",
+    "sceneLabel": "スマホのカメラロールと古い写真",
+    "text": "つい写真に残したくなるのは、どんな瞬間？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "部屋がぱっと明るくなる、温かいオレンジや黄色",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "静かで落ち着いた気持ちになれる、白や淡い青",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D016",
+    "image": "assets/questions/D016.webp",
+    "sceneLabel": "駅前の小さな花屋さん",
+    "text": "自分に一輪だけ花を買うなら、どんな色を選ぶ？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "手元をやさしく照らす、オレンジ色の間接照明",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "ちゃんと先まで見渡せる、落ち着いた明るさの灯り",
+        "scores": {
+          "shin": 2
+        }
+      }
+    ],
+    "id": "D017",
+    "image": "assets/questions/D017.webp",
+    "sceneLabel": "夜のデスクと小さなランプ",
+    "text": "夜の部屋で過ごすなら、どんな灯りが好き？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "念のため必要なものは、前日までにきちんと揃える",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "最低限だけ持って、あとは現地で楽しむ余白を残す",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D018",
+    "image": "assets/questions/D018.webp",
+    "sceneLabel": "旅行カバンと折りたたみ傘",
+    "text": "お出かけの準備をするとき、あなたのスタイルはどっち？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "好きな飲み物を飲んで、何もしないでぼーっとする",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "興味のあったことや、小さな勉強を少しずつ進める",
+        "scores": {
+          "shin": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D019",
+    "image": "assets/questions/D019.webp",
+    "sceneLabel": "朝の散歩道とベンチ",
+    "text": "もし毎日30分だけ「自由な時間」が増えたら、何をする？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "指で小さなハートや星を描いてみる",
+        "scores": {
+          "akari": 1,
+          "inori": 1
+        }
+      },
+      {
+        "label": "そっと拭いて、外の景色をくっきり見渡す",
+        "scores": {
+          "shin": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D020",
+    "image": "assets/questions/D020.webp",
+    "sceneLabel": "窓ガラスについた朝の結露",
+    "text": "冷え込んだ朝、息を吹きかけて白く曇った窓。ついやってしまうのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "街の喫茶店から漂ってくる、コーヒーの香り",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "おうちのごはんを思い出す、温かいシチューやパンの香り",
+        "scores": {
+          "akari": 2
+        }
+      }
+    ],
+    "id": "D021",
+    "image": "assets/questions/D021.webp",
+    "sceneLabel": "商店街の夕方とコロッケ屋さん",
+    "text": "歩いていて、思わず笑顔になってしまう香りは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "当日の流れをイメージして、準備を万端にしておく",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "「どんな一日になるかな」とワクワクしながら早めに休む",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D022",
+    "image": "assets/questions/D022.webp",
+    "sceneLabel": "カレンダーと小さな丸シール",
+    "text": "楽しみな予定の前日。あなたはどんな風に過ごす？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "長く使えて、思い出が染み込んでいるもの",
+        "scores": {
+          "akari": 1,
+          "shin": 1
+        }
+      },
+      {
+        "label": "見るたびに気分が軽くなって、新しい自分になれるもの",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D023",
+    "image": "assets/questions/D023.webp",
+    "sceneLabel": "古いマグカップと新しいグラス",
+    "text": "身の回りのものが少しずつ増えてきた。大切にしたい基準は？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "今日も誰かにとって、少し優しい日でありますように",
+        "scores": {
+          "akari": 1,
+          "inori": 1
+        }
+      },
+      {
+        "label": "帰ったら、まずは自分のペースでゆっくりしよう",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D024",
+    "image": "assets/questions/D024.webp",
+    "sceneLabel": "信号待ちの交差点と夕焼け",
+    "text": "ふと立ち止まった信号待ち。心のどこかで願うのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "朝の空気の匂いや、日差しのやわらかさ",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "お店のショーウィンドウや、街の飾りの変化",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D025",
+    "image": "assets/questions/D025.webp",
+    "sceneLabel": "洗濯物のいい香りとベランダ",
+    "text": "季節の変わり目、いちばん「来たな」と感じるのは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "甘くて温かいココアやカフェラテ",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "きりっと背筋が伸びる、深煎りコーヒー",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "気分が変わる、スパイスの効いたチャイ",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "やさしい香りのカモミールティー",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D026",
+    "image": "assets/questions/D026.webp",
+    "sceneLabel": "4種類のカップが並ぶテーブル",
+    "text": "ひと息つきたいとき、真っ先に飲みたくなるのは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "家族や友達に連絡して、お茶でもする",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "やりたかった家事や整理整頓をすっきり終える",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "行ったことのない駅やお店へふらっと出かける",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "お昼寝したり、ぼーっと窓の外を眺めたりする",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D027",
+    "image": "assets/questions/D027.webp",
+    "sceneLabel": "予定のない日曜日の午後",
+    "text": "ぽっかり空いた日曜日の午後。いちばんしたいことは？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "「あたたかい」",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "「まっすぐ」",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "「自由」",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "「穏やか」",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D028",
+    "image": "assets/questions/D028.webp",
+    "sceneLabel": "4つの言葉が並んだ小さなカード",
+    "text": "これからの毎日で、いちばん大切にしたい言葉は？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "顔色が明るく見える、やさしいベージュの傘",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "どんな服にも合う、しっかりした紺色の傘",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "雨の日が楽しくなる、きれいな水色や柄の傘",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "空が透けて見える、シンプルな透明の傘",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D029",
+    "image": "assets/questions/D029.webp",
+    "sceneLabel": "4つの色の傘が並ぶ玄関",
+    "text": "雨の朝、玄関で手に取るならどの傘？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "触っていてほっとする、やわらかな肌触り",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "何度も洗っても型崩れしない、安心の定番",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "いつもとは少し違う、新しいデザインや色",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "鏡を見たとき、ちょっとだけ物語の主人公みたいに見える色",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D030",
+    "image": "assets/questions/D030.webp",
+    "sceneLabel": "冬の朝のクローゼット",
+    "text": "今日着るニットを選ぶとしたら、どんな基準？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "誰かに添えたくなる、かわいい一筆箋やシール",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "書き心地が抜群で、ずっと使える定番のボールペン",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "まだ使ったことのない、珍しいアイデア文具",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "空や星のイラストが描かれた、小さなノート",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D031",
+    "image": "assets/questions/D031.webp",
+    "sceneLabel": "デスクに並んだ4つの文房具",
+    "text": "文房具屋さんで、つい買ってしまうのは？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "思わず口ずさみたくなる、やさしい歌",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "昔から聴き慣れている、安心するアルバム",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "まだ知らない国の、ちょっと軽やかな音楽",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "歌詞のない、静かなピアノや環境音",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D032",
+    "image": "assets/questions/D032.webp",
+    "sceneLabel": "4種類の音楽が流れる部屋",
+    "text": "家に帰ってすぐ流したいのは、どんな音？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "おいしそうなケーキやパンのフェア",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "歴史ある工芸品や、丁寧なものづくりの展示",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "遠くの町や、海外の旅先のポスター",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "美術館や、絵本原画展のお知らせ",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D033",
+    "image": "assets/questions/D033.webp",
+    "sceneLabel": "駅前の4つのポスター",
+    "text": "歩いていて、いちばん足が止まりやすいのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "お気に入りの香りのハンドクリームを塗るとき",
+        "scores": {
+          "akari": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "手帳を閉じて、「今日もよくやった」と思うとき",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "次の休日にしたいことを、布団の中で考えるとき",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      },
+      {
+        "label": "灯りを消して、静かな暗闇にほっとするとき",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D034",
+    "image": "assets/questions/D034.webp",
+    "sceneLabel": "お風呂上がりの4つのリラックスタイム",
+    "text": "一日の終わりに、いちばん幸せを感じるのは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "店員さんの動きやお店の温かさが伝わるカウンター",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "背中が壁にあって落ち着く、隅っこの席",
+        "scores": {
+          "shin": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "外を行き交う人や空が見える、窓際の席",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "本棚や絵のそばの、少し静かな席",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D035",
+    "image": "assets/questions/D035.webp",
+    "sceneLabel": "4つの席があるカフェ",
+    "text": "ひとりでカフェに入ったら、どの席を選ぶ？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "大切な人たちと、たくさん笑う一年にする",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "自分のペースを守りながら、一歩ずつ続ける",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "新しい場所や、新しいことに軽やかに挑戦する",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "小さな願いを大事にして、心が動く方を選ぶ",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D036",
+    "image": "assets/questions/D036.webp",
+    "sceneLabel": "4つの小さな目標カード",
+    "text": "来年の手帳の最初のページに書くなら？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "人々の暮らしや笑顔が写ったスナップ",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "整然と並んだ、古い石造りの街並み",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "まだ行ったことのない、遠い海の景色",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "朝もやの森や、静かな雪原の風景",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D037",
+    "image": "assets/questions/D037.webp",
+    "sceneLabel": "夜空と4つの街並み",
+    "text": "写真集をぱらっと開いたとき、いちばん長く眺めるのは？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "キッチンから聞こえる、湯沸かしやパンの音",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "いつもの時間にちゃんと鳴る、優しいアラーム",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "窓の外から聞こえる、鳥の声や風の音",
+        "scores": {
+          "tsubasa": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "音もなく、カーテンの隙間から入る朝日の光",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D038",
+    "image": "assets/questions/D038.webp",
+    "sceneLabel": "4つの朝の音",
+    "text": "休日の朝、いちばん心地よい目覚ましは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "おいしいものを食べて、誰かと少しおしゃべりする",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "机をきれいに拭いたり、散歩して頭を整理する",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "いつもと違うカフェやお店に行って空気を変える",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "スマホを置いて、好きな音楽や本で静かに休む",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D039",
+    "image": "assets/questions/D039.webp",
+    "sceneLabel": "4つのリフレッシュ方法",
+    "text": "少しだけ気分が曇った日。いちばん効くのは？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "誰かにも分けられる、ちょっとした飴やお菓子",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "いざというときに役立つ、メモ帳やハンカチ",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "待ち時間に開ける、読みかけの文庫本",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      },
+      {
+        "label": "お気に入りの香りや、小さなキーホルダー",
+        "scores": {
+          "inori": 1,
+          "tsubasa": 1
+        }
+      }
+    ],
+    "id": "D040",
+    "image": "assets/questions/D040.webp",
+    "sceneLabel": "4つの財布やバッグの中身",
+    "text": "かばんの中にひとつ入れておくと安心するのは？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "オレンジとピンクが混ざった、やさしい夕焼け",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "雲ひとつない、きりっと澄んだ冬の青空",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "白い雲が遠くへ流れていく、広い空",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "細い月と一番星が浮かぶ、静かな藍色",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D041",
+    "image": "assets/questions/D041.webp",
+    "sceneLabel": "コンビニの帰り道と4つの空",
+    "text": "ふと見上げて「あ、いいな」と思う空は？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "ふわふわで温かい、ウールのマフラー",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "使うほどに艶が出る、しっかりした革製品",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "さらりとして軽い、お気に入りのリネン",
+        "scores": {
+          "yohaku": 2
+        }
+      },
+      {
+        "label": "ページをめくる音まで好きな、古い紙の本",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D042",
+    "image": "assets/questions/D042.webp",
+    "sceneLabel": "4つの触り心地",
+    "text": "冬にいちばん「ほっ」とする手触りは？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "大切な人とゆっくりごはんを食べる日を作る",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "暮らしを整えつつ、普段できない用事を済ませる",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "少し足を伸ばして、小さな小旅行に出かける",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "目覚ましをかけずに、気の向くままに過ごす",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D043",
+    "image": "assets/questions/D043.webp",
+    "sceneLabel": "4つの週末の計画",
+    "text": "急な三連休ができたら、どう過ごす？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "「あなたと話すと、なんだかホッとするね」",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "「いつもちゃんと向き合ってくれてありがとう」",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "「あなたと一緒にいると、新しい発見があるね」",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "「無理しない、そういうペースがすごく素敵だね」",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D044",
+    "image": "assets/questions/D044.webp",
+    "sceneLabel": "4つの褒め言葉",
+    "text": "言われていちばんじんわりうれしいのは？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "犬の散歩の人や、あいさつが交わせる広い道",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "距離が分かりやすくて歩きやすい、いつもの周回コース",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "まだ歩いたことのない、奥へ続く木の階段",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "ベンチがあって、途中で立ち止まれる静かな水辺",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D045",
+    "image": "assets/questions/D045.webp",
+    "sceneLabel": "4つの小道が続く公園",
+    "text": "朝の公園を歩くなら、どのコース？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "温かい料理やケーキを囲んで過ごす時間",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "毎年同じようにツリーを飾る、変わらない季節の行事",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "街のイルミネーションを見に出かける散歩",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "静かな部屋で、ちょっと特別な夜を味わうひととき",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D046",
+    "image": "assets/questions/D046.webp",
+    "sceneLabel": "4種類のクリスマスの楽しみ",
+    "text": "大人のクリスマスで、いちばん好きな瞬間は？",
+    "type": "sense"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "誰かと半分こしたい、ふわふわのロールケーキ",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "しっかり満足感のある、素朴な焼き菓子",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "珍しい名前の、季節限定のスイーツ",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "温かいお茶に合う、小さなチョコレート一粒",
+        "scores": {
+          "yohaku": 2
+        }
+      }
+    ],
+    "id": "D047",
+    "image": "assets/questions/D047.webp",
+    "sceneLabel": "4つの朝の飲み物とお菓子",
+    "text": "おやつの時間に、ひとつだけ選ぶなら？",
+    "type": "action"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "お店の人や周りの人が、とても優しかったとき",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "電車や信号が、ちょうどよくスムーズに繋がったとき",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "ふと入ったお店で、素敵なものに出会えたとき",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "帰り道の空が、思いがけずきれいだったとき",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D048",
+    "image": "assets/questions/D048.webp",
+    "sceneLabel": "4つの小さな幸せのメモ",
+    "text": "「今日はツイてるな」と思うのは、どんなとき？",
+    "type": "value"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "誰かと一緒に笑ったり、助け合ったりした記憶",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "コツコツ続けて、できるようになったこと",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "新しく始めたことや、初めて行った場所",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "心のどこかで静かに育てていた、小さな楽しみや夢",
+        "scores": {
+          "inori": 2
+        }
+      }
+    ],
+    "id": "D049",
+    "image": "assets/questions/D049.webp",
+    "sceneLabel": "4つの手帳の開き方",
+    "text": "一年の終わりに振り返るなら、どれを思い出したい？",
+    "type": "intuition"
+  },
+  {
+    "category": "daily",
+    "choices": [
+      {
+        "label": "大切な人に、短い「おはよう」や「メリークリスマス」を送る",
+        "scores": {
+          "akari": 2
+        }
+      },
+      {
+        "label": "温かい飲み物を淹れて、いつもの朝を丁寧に始める",
+        "scores": {
+          "shin": 2
+        }
+      },
+      {
+        "label": "コートを羽織って、冬の朝の空気を吸いに外へ出てみる",
+        "scores": {
+          "tsubasa": 2
+        }
+      },
+      {
+        "label": "もう少しだけ布団や椅子で、今の余韻をゆっくり味わう",
+        "scores": {
+          "inori": 1,
+          "yohaku": 1
+        }
+      }
+    ],
+    "id": "D050",
+    "image": "assets/questions/D050.webp",
+    "sceneLabel": "4つの「クリスマスの朝の過ごし方」",
+    "text": "今朝、この手紙を読み終えたら、まず何をしてみたい？",
+    "type": "action"
+  }
+]
