@@ -221,6 +221,14 @@ body {
   text-align: center;
 }
 
+.load-error {
+  margin-top: 14px;
+  color: #e8a0a0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
 /* 部屋マップ：ポチ＋リーダーライン＋外側ボタン */
 .room-map {
   position: relative;

@@ -51,9 +51,25 @@ function applyImageWithFallback(imgEl, candidates, onDone) {
 }
 
 function initSceneImages() {
-  // 表紙と部屋はHTML側にsrcを持たせているので、未設定のときだけJSで読み込む
-  if (!$("cover-bg").getAttribute("src")) applyImageWithFallback($("cover-bg"), SCENE_IMAGES.cover);
-  if (!$("room-bg").getAttribute("src")) applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
+  // 表紙と部屋はHTML側にsrcを持たせているので、実在チェックだけ行い、失敗したら代替チェーンに切り替える
+  const coverImg = $("cover-bg");
+  const roomImg = $("room-bg");
+  if (coverImg) {
+    if (coverImg.getAttribute("src")) probePresetImage(coverImg, SCENE_IMAGES.cover);
+    else applyImageWithFallback(coverImg, SCENE_IMAGES.cover);
+  }
+  if (roomImg) {
+    if (roomImg.getAttribute("src")) probePresetImage(roomImg, SCENE_IMAGES.room);
+    else applyImageWithFallback(roomImg, SCENE_IMAGES.room);
+  }
+}
+
+// HTMLに直書きされたsrcが実在するか確認し、失敗したら代替チェーンに切り替える
+function probePresetImage(imgEl, candidates) {
+  const probe = new Image();
+  probe.onload = () => imgEl.classList.remove("hidden");
+  probe.onerror = () => applyImageWithFallback(imgEl, candidates);
+  probe.src = imgEl.getAttribute("src");
 }
 
 const state = {
@@ -118,12 +134,19 @@ function pickRandom(arr) {
 }
 
 async function init() {
-  const [qRes, lRes] = await Promise.all([
-    fetch("data/questions.json"),
-    fetch("data/letters.json")
-  ]);
-  state.questionsData = await qRes.json();
-  state.lettersData = await lRes.json();
+  try {
+    const [qRes, lRes] = await Promise.all([
+      fetch("data/questions.json"),
+      fetch("data/letters.json")
+    ]);
+    if (!qRes.ok || !lRes.ok) throw new Error("data load failed");
+    state.questionsData = await qRes.json();
+    state.lettersData = await lRes.json();
+  } catch (e) {
+    const errEl = $("load-error");
+    if (errEl) errEl.classList.remove("hidden");
+    return;
+  }
   bindEvents();
   initSceneImages();
 }
@@ -131,6 +154,12 @@ async function init() {
 function bindEvents() {
   // 表紙 -> プロローグ
   $("btn-open-book").addEventListener("click", () => showScreen("screen-prologue"));
+  $("btn-open-book").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      showScreen("screen-prologue");
+    }
+  });
   // プロローグ -> 部屋
   $("btn-to-room").addEventListener("click", () => showScreen("screen-room"));
 
@@ -335,12 +364,12 @@ function calculateResult() {
     hidden,
     key,
     place: state.selectedPlace,
-    salutation: d.salutations[key] || d.salutations.default,
-    strength: pickRandom(d.strengths[primary]),
-    hiddenCharm: pickRandom(d.hiddenCharms[hidden]),
-    placeMessage: pickRandom(d.placeMessages[state.selectedPlace]),
-    gift: d.gifts[key] || d.gifts.default,
-    closing: pickRandom(d.closings)
+    salutation: (d.salutations && (d.salutations[key] || d.salutations.default)) || "あなたへ",
+    strength: pickRandom((d.strengths && d.strengths[primary]) || []) || "あなたの歩んできた日々が、そのまま魅力になっています。",
+    hiddenCharm: pickRandom((d.hiddenCharms && d.hiddenCharms[hidden]) || []) || "まだ眠っている魅力が、静かに目覚めるのを待っています。",
+    placeMessage: pickRandom((d.placeMessages && d.placeMessages[state.selectedPlace]) || []) || "ここに、そっと置いておくね。",
+    gift: (d.gifts && (d.gifts[key] || d.gifts.default)) || { name: "小さな贈り物", meaning: "開けるまでの時間も、贈り物のうち。" },
+    closing: pickRandom(d.closings || []) || "メリークリスマス。"
   };
 }
 
@@ -480,38 +509,49 @@ async function drawShareCanvas() {
   ctx.fillText(`届いた場所：${PLACE_LABELS[r.place]}`, 540, 215);
 
   if (mode === "full") {
-    // 3. 贈り物サムネイルフォールバック（個別 → 組み合わせ → 軸 → 共通 → 枠のみ）
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#7b1e26";
+    ctx.font = "bold 36px serif";
+    wrapText(ctx, r.salutation, 110, 320, 860, 50);
+
+    ctx.fillStyle = "#2f2621";
+    ctx.font = "29px serif";
+    wrapText(ctx, r.strength, 110, 465, 860, 46);
+    wrapText(ctx, r.hiddenCharm, 110, 640, 860, 46);
+    wrapText(ctx, r.placeMessage, 110, 815, 860, 46);
+
+    // 贈り物サムネイルフォールバック（個別 → 組み合わせ → 軸 → 共通 → 枠のみ）
     const giftImg = await loadFirstImage(getGiftImageCandidates(r));
     if (giftImg) {
       ctx.save();
       ctx.beginPath();
-      ctx.roundRect(110, 910, 140, 140, 20);
+      ctx.roundRect(110, 945, 110, 110, 18);
       ctx.clip();
-      ctx.drawImage(giftImg, 110, 910, 140, 140);
+      ctx.drawImage(giftImg, 110, 945, 110, 110);
       ctx.restore();
     } else {
       ctx.strokeStyle = "#c69f59";
       ctx.lineWidth = 3;
-      ctx.strokeRect(110, 910, 140, 140);
+      ctx.strokeRect(110, 945, 110, 110);
       ctx.fillStyle = "#7b1e26";
-      ctx.font = "54px serif";
+      ctx.font = "48px serif";
       ctx.textAlign = "center";
-      ctx.fillText("✦", 180, 998);
+      ctx.fillText("✦", 165, 1018);
     }
 
     ctx.textAlign = "left";
     ctx.fillStyle = "#7b1e26";
-    ctx.font = "bold 36px serif";
-    wrapText(ctx, r.salutation, 110, 340, 860, 54);
+    ctx.font = "bold 29px serif";
+    wrapText(ctx, `贈り物：${r.gift.name}`, 245, 990, 720, 40);
 
     ctx.fillStyle = "#2f2621";
-    ctx.font = "30px serif";
-    wrapText(ctx, r.strength, 110, 490, 860, 52);
-    wrapText(ctx, r.hiddenCharm, 110, 700, 860, 52);
+    ctx.font = "24px serif";
+    wrapText(ctx, r.gift.meaning, 110, 1095, 860, 36);
 
-    ctx.fillStyle = "#7b1e26";
-    ctx.font = "bold 30px serif";
-    wrapText(ctx, `贈り物：${r.gift.name}`, 276, 975, 750, 44);
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#5a463a";
+    ctx.font = "21px serif";
+    ctx.fillText(r.closing, 540, 1225);
   } else {
     ctx.textAlign = "center";
     ctx.fillStyle = "#7b1e26";
@@ -524,8 +564,8 @@ async function drawShareCanvas() {
 
   ctx.textAlign = "center";
   ctx.fillStyle = "#6b584b";
-  ctx.font = "24px serif";
-  ctx.fillText(window.location.href, 540, 1230);
+  ctx.font = "22px serif";
+  ctx.fillText(window.location.href, 540, 1285);
 
   return canvas;
 }
@@ -554,16 +594,30 @@ async function saveShareImage() {
 }
 
 async function shareImage() {
-  const canvas = await drawShareCanvas();
+  let canvas;
+  try {
+    canvas = await drawShareCanvas();
+  } catch (e) {
+    return;
+  }
   const mode = document.querySelector('input[name="shareMode"]:checked').value;
   const text = (mode === "full"
     ? "『サンタさんが来た朝』で、自分だけの手紙が届いたよ。"
     : "今朝、サンタさんが来た！") + "\n" + window.location.href;
 
   canvas.toBlob(async (blob) => {
+    if (!blob) {
+      saveShareImage();
+      return;
+    }
     const file = new File([blob], "santa-morning-letter.png", { type: "image/png" });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      await navigator.share({ title: "サンタさんが来た朝", text, files: [file] });
+      try {
+        await navigator.share({ title: "サンタさんが来た朝", text, files: [file] });
+      } catch (e) {
+        // 共有シートのキャンセルは通常操作なので何もしない
+        if (!e || e.name !== "AbortError") saveShareImage();
+      }
     } else if (navigator.share) {
       try {
         await navigator.share({ title: "サンタさんが来た朝", text });
