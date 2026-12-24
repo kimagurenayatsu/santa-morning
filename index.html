@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>サンタさんが来た朝</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app" class="book-frame">
+
+    <!-- ① 表紙 -->
+    <section id="screen-cover" class="screen active">
+      <div class="cover-card" id="btn-open-book" role="button" tabindex="0" aria-label="絵本を開く">
+        <p class="eyebrow">A Christmas Morning Picture Book</p>
+        <h1 class="book-title">サンタさんが来た朝</h1>
+        <p class="cover-hook">ねえ、最後にサンタさんを待ったのはいつですか？</p>
+        <div class="cover-ornament">✦</div>
+        <span class="tap-hint">表紙をタッチして開く</span>
+      </div>
+    </section>
+
+    <!-- ② プロローグ -->
+    <section id="screen-prologue" class="screen">
+      <div class="paper-panel">
+        <p class="prologue-text">
+          大人になって、いつの間にか靴下を掛けるのをやめてしまった。<br />
+          それでも今朝、窓から差し込む金色の光の中で、<br />
+          少し懐かしい気配がしたんだ。<br /><br />
+          さあ、あなたの部屋をのぞいてみよう。
+        </p>
+        <button id="btn-to-room" class="btn-primary">部屋へ入る</button>
+      </div>
+    </section>
+
+    <!-- ③ クリスマスの部屋（受取場所の選択 / 帰還後の開封） -->
+    <section id="screen-room" class="screen">
+      <header class="room-header">
+        <h2 id="room-title">どこにプレゼントを置いてほしい？</h2>
+        <p id="room-subtitle" class="sub-text">好きな場所をひとつタッチしてね</p>
+      </header>
+
+      <div class="room-stage" aria-label="クリスマスの朝のリビング">
+        <!-- 実際の完成時は大きな絵本イラストを背景に配置 -->
+        <button class="hotspot" data-place="tree" style="left: 16%; top: 56%;">
+          <span class="hotspot-label">クリスマスツリーの下</span>
+        </button>
+        <button class="hotspot" data-place="stocking" style="left: 82%; top: 44%;">
+          <span class="hotspot-label">ドアノブに掛けた靴下</span>
+        </button>
+        <button class="hotspot" data-place="table" style="left: 48%; top: 68%;">
+          <span class="hotspot-label">クッキーを置いたテーブル</span>
+        </button>
+        <button class="hotspot" data-place="window" style="left: 26%; top: 28%;">
+          <span class="hotspot-label">雪の見える窓辺</span>
+        </button>
+        <button class="hotspot" data-place="chair" style="left: 68%; top: 62%;">
+          <span class="hotspot-label">暖炉の前の椅子</span>
+        </button>
+      </div>
+
+      <div class="room-footer">
+        <button id="btn-start-quiz" class="btn-primary" disabled>ここにする</button>
+        <button id="btn-open-gift" class="btn-gold hidden">プレゼントを開ける</button>
+      </div>
+    </section>
+
+    <!-- ④ 質問画面（16問） -->
+    <section id="screen-quiz" class="screen">
+      <header class="quiz-header">
+        <div class="quiz-progress">
+          <span id="quiz-count">1 / 16</span>
+        </div>
+        <div class="tree-progress" aria-label="ツリーの飾り">
+          <span class="tree-icon">🎄</span>
+          <div id="ornament-bar" class="ornament-bar"></div>
+        </div>
+      </header>
+
+      <article class="quiz-card">
+        <div id="quiz-illustration" class="quiz-illustration">
+          <span id="quiz-illust-label">情景イラスト</span>
+        </div>
+        <h2 id="quiz-question" class="quiz-question"></h2>
+        <div id="quiz-choices" class="choices-grid"></div>
+      </article>
+    </section>
+
+    <!-- ⑤ 手紙画面 -->
+    <section id="screen-letter" class="screen">
+      <div id="letter-envelope" class="letter-paper">
+        <p id="letter-place-tag" class="letter-meta"></p>
+        <h2 id="letter-salutation" class="letter-salutation"></h2>
+        <div id="letter-body" class="letter-body"></div>
+
+        <div class="gift-box">
+          <p class="gift-label">今朝の贈り物</p>
+          <p id="letter-gift-name" class="gift-name"></p>
+          <p id="letter-gift-meaning" class="gift-meaning"></p>
+        </div>
+
+        <p id="letter-closing" class="letter-closing"></p>
+        <p class="letter-signature">— サンタクロースより</p>
+      </div>
+
+      <div class="share-controls">
+        <div class="share-mode-toggle">
+          <label>
+            <input type="radio" name="shareMode" value="full" checked />
+            魅力・贈り物を含めて画像にする
+          </label>
+          <label>
+            <input type="radio" name="shareMode" value="teaser" />
+            体験だけ共有（「今朝、サンタさんが来た！」）
+          </label>
+        </div>
+        <div class="action-row">
+          <button id="btn-save-image" class="btn-primary">4:5画像を生成・保存</button>
+          <button id="btn-share-image" class="btn-gold">SNSでシェア</button>
+        </div>
+        <button id="btn-retry" class="btn-ghost">もう一度、新しい朝を迎える</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 画像保存モーダル（長押し保存） -->
+  <div id="img-modal" class="img-modal hidden" role="dialog" aria-modal="true">
+    <div class="img-modal-card">
+      <h3 class="img-modal-title">シェア画像</h3>
+      <p class="img-modal-note">👇 画像を長押しして保存してね</p>
+      <img id="img-modal-preview" class="img-modal-preview" alt="サンタさんが来た朝 シェア画像" />
+      <button type="button" id="img-modal-close" class="btn-primary">閉じる</button>
+    </div>
+  </div>
+
+  <!-- 4:5 保存・シェア画像描画用（非表示） -->
+  <canvas id="share-canvas" width="1080" height="1350" hidden></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>

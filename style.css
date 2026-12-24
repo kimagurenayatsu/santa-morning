@@ -1,0 +1,401 @@
+:root {
+  --red: #7b1e26;
+  --moss: #264134;
+  --gold: #c69f59;
+  --paper: #f6efe2;
+  --ink: #2f2621;
+  --shadow: 0 18px 40px rgba(25, 16, 12, 0.32);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: radial-gradient(circle at top, #3e2d24, #1b1512);
+  color: var(--ink);
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", serif;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.book-frame {
+  width: 100%;
+  max-width: 560px;
+}
+
+.screen {
+  display: none;
+  animation: fadeIn 0.45s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ① 表紙 */
+.cover-card {
+  background: linear-gradient(155deg, var(--red), #4c1117);
+  color: #f9efd9;
+  border: 3px solid var(--gold);
+  border-radius: 16px;
+  padding: 64px 28px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.book-title {
+  font-size: 2rem;
+  margin: 0 0 24px;
+  letter-spacing: 0.08em;
+}
+
+.cover-hook {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin: 0 0 32px;
+}
+
+.cover-ornament {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.tap-hint {
+  font-size: 0.85rem;
+  opacity: 0.88;
+}
+
+/* ② プロローグ */
+.paper-panel,
+.quiz-card,
+.letter-paper {
+  background: var(--paper);
+  border: 2px solid var(--gold);
+  border-radius: 14px;
+  padding: 28px 22px;
+  box-shadow: var(--shadow);
+}
+
+.prologue-text {
+  line-height: 2;
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+/* ③ 部屋 */
+.room-header {
+  color: #f7ebd4;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.sub-text {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin: 6px 0 0;
+}
+
+.room-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  border: 2px solid var(--gold);
+  background: linear-gradient(180deg, #3c5448 0%, #26392f 55%, #4a3527 100%);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: rgba(246, 239, 226, 0.92);
+  color: var(--ink);
+  border: 1.5px solid var(--gold);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.hotspot:hover,
+.hotspot.selected {
+  background: #fff7e2;
+  transform: translate(-50%, -50%) scale(1.06);
+  box-shadow: 0 0 0 6px rgba(198, 159, 89, 0.35), 0 0 18px rgba(255, 226, 148, 0.8);
+}
+
+.hotspot.has-gift::after {
+  content: " 🎁";
+}
+
+.room-footer {
+  margin-top: 16px;
+  text-align: center;
+}
+
+/* ④ 質問画面 */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f7ebd4;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.tree-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ornament-bar {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+  max-width: 180px;
+}
+
+.ornament-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.quiz-illustration {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #2d4237, #5c4332);
+  border: 1.5px solid var(--gold);
+  border-radius: 10px;
+  color: #f6efe2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.quiz-question {
+  font-size: 1.12rem;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.choices-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.choices-grid.two-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.choice-btn {
+  background: #fffaf0;
+  border: 1.5px solid #cbb184;
+  border-radius: 10px;
+  padding: 14px 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+}
+
+.choice-btn:hover {
+  background: #fdf1d6;
+  border-color: var(--red);
+  transform: translateY(-2px);
+}
+
+/* ⑤ 手紙画面（受取場所ごとに雰囲気を変える） */
+.letter-paper[data-place="tree"] { border-color: #2f6b47; background: #f4f1e6; }
+.letter-paper[data-place="stocking"] { border-color: #8b2630; background: #f8eee7; }
+.letter-paper[data-place="table"] { border-color: #b88446; background: #f7efe0; }
+.letter-paper[data-place="window"] { border-color: #5c7c93; background: #f1f4f7; }
+.letter-paper[data-place="chair"] { border-color: #964b2a; background: #f5ebe0; }
+
+.letter-meta {
+  font-size: 0.8rem;
+  color: #6b584b;
+  margin: 0 0 10px;
+}
+
+.letter-salutation {
+  font-size: 1.18rem;
+  color: var(--red);
+  margin: 0 0 16px;
+}
+
+.letter-body p {
+  line-height: 1.9;
+  margin: 0 0 14px;
+}
+
+.gift-box {
+  background: rgba(198, 159, 89, 0.14);
+  border-left: 3px solid var(--gold);
+  padding: 12px 14px;
+  margin: 18px 0;
+}
+
+.gift-label {
+  font-size: 0.78rem;
+  margin: 0 0 4px;
+  color: #6b584b;
+}
+
+.gift-name {
+  font-weight: bold;
+  margin: 0 0 6px;
+}
+
+.gift-meaning {
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.letter-closing {
+  margin: 16px 0 8px;
+  line-height: 1.8;
+}
+
+.letter-signature {
+  text-align: right;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* ボタン・シェア操作 */
+.btn-primary,
+.btn-gold,
+.btn-ghost {
+  font-family: inherit;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--red);
+  color: #fff6e5;
+}
+
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #261b12;
+  font-weight: bold;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #f6efe2;
+  border: 1px solid rgba(246, 239, 226, 0.45);
+  width: 100%;
+  margin-top: 10px;
+}
+
+.share-controls {
+  margin-top: 18px;
+  color: #f6efe2;
+}
+
+.share-mode-toggle {
+  display: grid;
+  gap: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+}
+
+.action-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* 画像保存モーダル（長押し保存） */
+.img-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(27, 21, 18, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 999;
+}
+
+.img-modal.hidden {
+  display: none !important;
+}
+
+.img-modal-card {
+  background: var(--paper);
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  max-width: 520px;
+  width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 20px 18px 24px;
+  text-align: center;
+}
+
+.img-modal-title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.img-modal-note {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--red);
+}
+
+.img-modal-preview {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--gold);
+  display: block;
+  margin-bottom: 16px;
+  -webkit-touch-callout: default;
+}
