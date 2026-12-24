@@ -198,7 +198,8 @@ body {
   border: 1.5px solid var(--gold);
   border-radius: 999px;
   padding: 6px 12px;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
+  white-space: nowrap;
   font-family: inherit;
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s, background 0.2s;

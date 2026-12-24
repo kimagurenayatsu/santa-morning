@@ -28,6 +28,7 @@ function applyImageWithFallback(imgEl, candidates, onDone) {
     if (typeof onDone === "function") onDone(loaded);
   };
 
+  // 要素に直接srcを入れると読み込まれないことがあるため、先に使い捨てのImageで読み込みを確認してから要素へ反映する
   const tryNext = () => {
     if (idx >= list.length) {
       imgEl.removeAttribute("src");
@@ -35,14 +36,16 @@ function applyImageWithFallback(imgEl, candidates, onDone) {
       finish(false);
       return;
     }
-    imgEl.src = list[idx++];
+    const url = list[idx++];
+    const probe = new Image();
+    probe.onload = () => {
+      imgEl.src = url;
+      imgEl.classList.remove("hidden");
+      finish(true);
+    };
+    probe.onerror = tryNext;
+    probe.src = url;
   };
-
-  imgEl.onload = () => {
-    imgEl.classList.remove("hidden");
-    finish(true);
-  };
-  imgEl.onerror = tryNext;
 
   tryNext();
 }
@@ -309,9 +312,13 @@ function finishQuizAndReturnToRoom() {
   $("btn-start-quiz").classList.add("hidden");
   $("btn-open-gift").classList.remove("hidden");
 
+  // 帰還後は、選んだ場所だけを表示して押せるようにする
   document.querySelectorAll(".hotspot").forEach((h) => {
     if (h.dataset.place === state.selectedPlace) {
+      h.classList.remove("hidden");
       h.classList.add("selected", "has-gift");
+    } else {
+      h.classList.add("hidden");
     }
   });
 
@@ -451,7 +458,7 @@ async function drawShareCanvas() {
 
     ctx.fillStyle = "#7b1e26";
     ctx.font = "bold 30px serif";
-    ctx.fillText(`贈り物：${r.gift.name}`, 276, 975);
+    wrapText(ctx, `贈り物：${r.gift.name}`, 276, 975, 750, 44);
   } else {
     ctx.textAlign = "center";
     ctx.fillStyle = "#7b1e26";
@@ -527,7 +534,7 @@ function resetGame() {
   $("btn-start-quiz").classList.remove("hidden");
   $("btn-start-quiz").disabled = true;
   $("btn-open-gift").classList.add("hidden");
-  document.querySelectorAll(".hotspot").forEach((h) => h.classList.remove("selected", "has-gift"));
+  document.querySelectorAll(".hotspot").forEach((h) => h.classList.remove("selected", "has-gift", "hidden"));
   showScreen("screen-cover");
 }
 
