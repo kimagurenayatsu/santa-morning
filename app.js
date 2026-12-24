@@ -8,6 +8,50 @@ const PLACE_LABELS = {
 
 const AXES = ["akari", "shin", "tsubasa", "yohaku", "inori"]; // 灯り / 芯 / 翼 / 余白 / 祈り
 
+// 画面ごとの画像候補（専用画像 → 共通シーン画像 → CSSの絵本フレームの順に逃がす）
+const SCENE_IMAGES = {
+  cover: ["assets/scenes/cover.webp"],
+  room: ["assets/scenes/room.webp"],
+  roomMorning: ["assets/scenes/room-morning.webp", "assets/scenes/room.webp"],
+  fantasyDefault: ["assets/scenes/fantasy-default.webp"],
+  dailyDefault: ["assets/scenes/daily-default.webp"]
+};
+
+function applyImageWithFallback(imgEl, candidates, onDone) {
+  if (!imgEl) return;
+  const list = (candidates || []).filter(Boolean);
+  let idx = 0;
+
+  imgEl.classList.add("hidden");
+
+  const finish = (loaded) => {
+    if (typeof onDone === "function") onDone(loaded);
+  };
+
+  const tryNext = () => {
+    if (idx >= list.length) {
+      imgEl.removeAttribute("src");
+      imgEl.classList.add("hidden");
+      finish(false);
+      return;
+    }
+    imgEl.src = list[idx++];
+  };
+
+  imgEl.onload = () => {
+    imgEl.classList.remove("hidden");
+    finish(true);
+  };
+  imgEl.onerror = tryNext;
+
+  tryNext();
+}
+
+function initSceneImages() {
+  applyImageWithFallback($("cover-bg"), SCENE_IMAGES.cover);
+  applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
+}
+
 const state = {
   questionsData: [],
   lettersData: null,
@@ -49,6 +93,7 @@ async function init() {
   state.questionsData = await qRes.json();
   state.lettersData = await lRes.json();
   bindEvents();
+  initSceneImages();
 }
 
 function bindEvents() {
@@ -109,21 +154,91 @@ function startQuiz() {
   showScreen("screen-quiz");
 }
 
+function setQuizImage(question) {
+  const fallback = $("quiz-fallback");
+  $("quiz-illust-label").textContent = question.sceneLabel || "情景イラスト";
+
+  const categoryFallback =
+    question.category === "fantasy"
+      ? SCENE_IMAGES.fantasyDefault
+      : SCENE_IMAGES.dailyDefault;
+
+  applyImageWithFallback(
+    $("quiz-image"),
+    [question.image, ...categoryFallback],
+    (loaded) => {
+      fallback.classList.toggle("hidden", loaded);
+    }
+  );
+}
+
+// 4択カードの共通挿絵（選択肢のスコアが一番高い軸から自動で選ぶ）
+const CHOICE_FALLBACK_IMAGES = {
+  akari: "assets/choices/akari.webp",
+  shin: "assets/choices/shin.webp",
+  tsubasa: "assets/choices/tsubasa.webp",
+  yohaku: "assets/choices/yohaku.webp",
+  inori: "assets/choices/inori.webp",
+  default: "assets/choices/default.webp"
+};
+
+function getPrimaryAxisOfChoice(choice) {
+  const entries = Object.entries(choice.scores || {});
+  if (entries.length === 0) return "default";
+  entries.sort((a, b) => b[1] - a[1]);
+  return entries[0][0];
+}
+
 function renderQuestion() {
   const q = state.quizList[state.currentIndex];
   const total = state.quizList.length;
   $("quiz-count").textContent = `${state.currentIndex + 1} / ${total}`;
-  $("quiz-illust-label").textContent = q.sceneLabel || "情景イラスト";
+  setQuizImage(q);
   $("quiz-question").textContent = q.text;
 
+  const isFourChoice = q.choices.length === 4;
   const grid = $("quiz-choices");
   grid.innerHTML = "";
   grid.className = q.choices.length === 2 ? "choices-grid two-col" : "choices-grid";
 
   q.choices.forEach((choice) => {
     const btn = document.createElement("button");
-    btn.className = "choice-btn";
-    btn.textContent = choice.label;
+    btn.className = isFourChoice ? "choice-btn has-thumb" : "choice-btn";
+
+    if (isFourChoice) {
+      const axis = getPrimaryAxisOfChoice(choice);
+      const candidates = [
+        choice.image,
+        CHOICE_FALLBACK_IMAGES[axis],
+        CHOICE_FALLBACK_IMAGES.default
+      ].filter(Boolean);
+
+      const thumbWrap = document.createElement("span");
+      thumbWrap.className = "choice-thumb-wrap";
+
+      const img = document.createElement("img");
+      img.className = "choice-thumb hidden";
+      img.alt = "";
+
+      const mark = document.createElement("span");
+      mark.className = "choice-thumb-mark";
+      mark.textContent = "✦";
+
+      thumbWrap.append(img, mark);
+
+      const label = document.createElement("span");
+      label.className = "choice-label";
+      label.textContent = choice.label;
+
+      btn.append(thumbWrap, label);
+
+      applyImageWithFallback(img, candidates, (loaded) => {
+        mark.classList.toggle("hidden", loaded);
+      });
+    } else {
+      btn.textContent = choice.label;
+    }
+
     btn.addEventListener("click", () => handleAnswer(q, choice));
     grid.appendChild(btn);
   });
@@ -185,6 +300,9 @@ function finishQuizAndReturnToRoom() {
   state.result = calculateResult();
   state.isReturnToRoom = true;
 
+  // 帰還後の部屋背景（プレゼント出現後の差分があれば差し替え、なければ通常の部屋背景）
+  applyImageWithFallback($("room-bg"), SCENE_IMAGES.roomMorning);
+
   $("room-title").textContent = "おかえりなさい。";
   $("room-subtitle").textContent = `${PLACE_LABELS[state.selectedPlace]}に、プレゼントが届いているよ。`;
   $("btn-start-quiz").classList.add("hidden");
@@ -197,6 +315,46 @@ function finishQuizAndReturnToRoom() {
   });
 
   showScreen("screen-room");
+}
+
+// 手紙背景（場所別 → 共通）と贈り物画像（個別 → 組み合わせ → 軸 → 共通）の候補
+const LETTER_BG_IMAGES = {
+  tree: ["assets/letters/bg-tree.webp", "assets/letters/bg-default.webp"],
+  stocking: ["assets/letters/bg-stocking.webp", "assets/letters/bg-default.webp"],
+  table: ["assets/letters/bg-table.webp", "assets/letters/bg-default.webp"],
+  window: ["assets/letters/bg-window.webp", "assets/letters/bg-default.webp"],
+  chair: ["assets/letters/bg-chair.webp", "assets/letters/bg-default.webp"],
+  default: ["assets/letters/bg-default.webp"]
+};
+
+function getGiftImageCandidates(result) {
+  return [
+    result.gift?.image,
+    `assets/gifts/${result.key}.webp`,
+    `assets/gifts/axis-${result.primary}.webp`,
+    "assets/gifts/default.webp"
+  ].filter(Boolean);
+}
+
+// Canvas描画用：候補のうち最初に読み込めた画像を返す（無ければ null）
+function loadFirstImage(candidates) {
+  return new Promise((resolve) => {
+    const list = (candidates || []).filter(Boolean);
+    let idx = 0;
+
+    const tryNext = () => {
+      if (idx >= list.length) {
+        resolve(null);
+        return;
+      }
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = tryNext;
+      img.src = list[idx++];
+    };
+
+    tryNext();
+  });
 }
 
 function renderLetter() {
@@ -212,17 +370,39 @@ function renderLetter() {
   $("letter-gift-name").textContent = r.gift.name;
   $("letter-gift-meaning").textContent = r.gift.meaning;
   $("letter-closing").textContent = r.closing;
+
+  // 手紙背景フォールバック
+  const bgCandidates = LETTER_BG_IMAGES[r.place] || LETTER_BG_IMAGES.default;
+  applyImageWithFallback($("letter-bg"), bgCandidates);
+
+  // 贈り物画像フォールバック
+  const giftMark = $("letter-gift-mark");
+  applyImageWithFallback($("letter-gift-img"), getGiftImageCandidates(r), (loaded) => {
+    giftMark.classList.toggle("hidden", loaded);
+  });
 }
 
-function drawShareCanvas() {
+async function drawShareCanvas() {
   const canvas = $("share-canvas");
   const ctx = canvas.getContext("2d");
   const mode = document.querySelector('input[name="shareMode"]:checked').value;
   const r = state.result;
 
-  // 背景（4:5 / 1080 x 1350）
+  // 1. ベース紙面（画像がなくても必ずこの見た目になる）
   ctx.fillStyle = "#f6efe2";
   ctx.fillRect(0, 0, 1080, 1350);
+
+  // 2. 背景画像フォールバック（場所別 → 共通 → 省略）
+  const bgImg = await loadFirstImage(LETTER_BG_IMAGES[r.place] || LETTER_BG_IMAGES.default);
+  if (bgImg) {
+    ctx.save();
+    ctx.globalAlpha = 0.24;
+    ctx.drawImage(bgImg, 0, 0, 1080, 1350);
+    ctx.restore();
+
+    ctx.fillStyle = "rgba(246, 239, 226, 0.55)";
+    ctx.fillRect(0, 0, 1080, 1350);
+  }
 
   // 外枠
   ctx.strokeStyle = "#c69f59";
@@ -238,9 +418,27 @@ function drawShareCanvas() {
   ctx.font = "28px serif";
   ctx.fillText(`届いた場所：${PLACE_LABELS[r.place]}`, 540, 215);
 
-  ctx.textAlign = "left";
-  ctx.fillStyle = "#2f2621";
   if (mode === "full") {
+    // 3. 贈り物サムネイルフォールバック（個別 → 組み合わせ → 軸 → 共通 → 枠のみ）
+    const giftImg = await loadFirstImage(getGiftImageCandidates(r));
+    if (giftImg) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(110, 910, 140, 140, 20);
+      ctx.clip();
+      ctx.drawImage(giftImg, 110, 910, 140, 140);
+      ctx.restore();
+    } else {
+      ctx.strokeStyle = "#c69f59";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(110, 910, 140, 140);
+      ctx.fillStyle = "#7b1e26";
+      ctx.font = "54px serif";
+      ctx.textAlign = "center";
+      ctx.fillText("✦", 180, 998);
+    }
+
+    ctx.textAlign = "left";
     ctx.fillStyle = "#7b1e26";
     ctx.font = "bold 36px serif";
     wrapText(ctx, r.salutation, 110, 340, 860, 54);
@@ -252,7 +450,7 @@ function drawShareCanvas() {
 
     ctx.fillStyle = "#7b1e26";
     ctx.font = "bold 30px serif";
-    ctx.fillText(`贈り物：${r.gift.name}`, 110, 980);
+    ctx.fillText(`贈り物：${r.gift.name}`, 276, 975);
   } else {
     ctx.textAlign = "center";
     ctx.fillStyle = "#7b1e26";
@@ -287,15 +485,15 @@ function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
   if (line) ctx.fillText(line, x, curY);
 }
 
-function saveShareImage() {
+async function saveShareImage() {
   // iPhoneでは直接ダウンロードが効かないため、画像を大きく表示して長押し保存してもらう
-  const canvas = drawShareCanvas();
+  const canvas = await drawShareCanvas();
   $("img-modal-preview").src = canvas.toDataURL("image/png");
   $("img-modal").classList.remove("hidden");
 }
 
 async function shareImage() {
-  const canvas = drawShareCanvas();
+  const canvas = await drawShareCanvas();
   const mode = document.querySelector('input[name="shareMode"]:checked').value;
   const text = (mode === "full"
     ? "『サンタさんが来た朝』で、自分だけの手紙が届いたよ。"
@@ -321,6 +519,8 @@ function resetGame() {
   state.selectedPlace = null;
   state.isReturnToRoom = false;
   state.result = null;
+  // 部屋背景を通常版に戻す
+  applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
   $("room-title").textContent = "どこにプレゼントを置いてほしい？";
   $("room-subtitle").textContent = "好きな場所をひとつタッチしてね";
   $("btn-start-quiz").classList.remove("hidden");

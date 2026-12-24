@@ -12,11 +12,15 @@
     <!-- ① 表紙 -->
     <section id="screen-cover" class="screen active">
       <div class="cover-card" id="btn-open-book" role="button" tabindex="0" aria-label="絵本を開く">
-        <p class="eyebrow">A Christmas Morning Picture Book</p>
-        <h1 class="book-title">サンタさんが来た朝</h1>
-        <p class="cover-hook">ねえ、最後にサンタさんを待ったのはいつですか？</p>
-        <div class="cover-ornament">✦</div>
-        <span class="tap-hint">表紙をタッチして開く</span>
+        <img id="cover-bg" class="scene-bg hidden" alt="" aria-hidden="true" />
+        <div class="cover-scrim"></div>
+        <div class="cover-content">
+          <p class="eyebrow">A Christmas Morning Picture Book</p>
+          <h1 class="book-title">サンタさんが来た朝</h1>
+          <p class="cover-hook">ねえ、最後にサンタさんを待ったのはいつですか？</p>
+          <div class="cover-ornament">✦</div>
+          <span class="tap-hint">表紙をタッチして開く</span>
+        </div>
       </div>
     </section>
 
@@ -41,7 +45,8 @@
       </header>
 
       <div class="room-stage" aria-label="クリスマスの朝のリビング">
-        <!-- 実際の完成時は大きな絵本イラストを背景に配置 -->
+        <img id="room-bg" class="scene-bg hidden" alt="" aria-hidden="true" />
+        <div class="room-scrim"></div>
         <button class="hotspot" data-place="tree" style="left: 16%; top: 56%;">
           <span class="hotspot-label">クリスマスツリーの下</span>
         </button>
@@ -79,7 +84,11 @@
 
       <article class="quiz-card">
         <div id="quiz-illustration" class="quiz-illustration">
-          <span id="quiz-illust-label">情景イラスト</span>
+          <img id="quiz-image" class="quiz-image hidden" alt="" />
+          <div id="quiz-fallback" class="quiz-fallback">
+            <span class="quiz-fallback-badge">絵本の一場面</span>
+            <span id="quiz-illust-label">情景イラスト</span>
+          </div>
         </div>
         <h2 id="quiz-question" class="quiz-question"></h2>
         <div id="quiz-choices" class="choices-grid"></div>
@@ -89,18 +98,28 @@
     <!-- ⑤ 手紙画面 -->
     <section id="screen-letter" class="screen">
       <div id="letter-envelope" class="letter-paper">
-        <p id="letter-place-tag" class="letter-meta"></p>
-        <h2 id="letter-salutation" class="letter-salutation"></h2>
-        <div id="letter-body" class="letter-body"></div>
+        <img id="letter-bg" class="letter-bg hidden" alt="" aria-hidden="true" />
+        <div class="letter-scrim"></div>
+        <div class="letter-content">
+          <p id="letter-place-tag" class="letter-meta"></p>
+          <h2 id="letter-salutation" class="letter-salutation"></h2>
+          <div id="letter-body" class="letter-body"></div>
 
-        <div class="gift-box">
-          <p class="gift-label">今朝の贈り物</p>
-          <p id="letter-gift-name" class="gift-name"></p>
-          <p id="letter-gift-meaning" class="gift-meaning"></p>
+          <div class="gift-box">
+            <div class="gift-thumb-wrap">
+              <img id="letter-gift-img" class="gift-thumb hidden" alt="" />
+              <span id="letter-gift-mark" class="gift-mark">🎁</span>
+            </div>
+            <div class="gift-text">
+              <p class="gift-label">今朝の贈り物</p>
+              <p id="letter-gift-name" class="gift-name"></p>
+              <p id="letter-gift-meaning" class="gift-meaning"></p>
+            </div>
+          </div>
+
+          <p id="letter-closing" class="letter-closing"></p>
+          <p class="letter-signature">— サンタクロースより</p>
         </div>
-
-        <p id="letter-closing" class="letter-closing"></p>
-        <p class="letter-signature">— サンタクロースより</p>
       </div>
 
       <div class="share-controls">

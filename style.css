@@ -47,6 +47,8 @@ body {
 
 /* ① 表紙 */
 .cover-card {
+  position: relative;
+  overflow: hidden;
   background: linear-gradient(155deg, var(--red), #4c1117);
   color: #f9efd9;
   border: 3px solid var(--gold);
@@ -55,6 +57,41 @@ body {
   text-align: center;
   box-shadow: var(--shadow);
   cursor: pointer;
+}
+
+.scene-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.cover-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at center, rgba(42, 12, 16, 0.45), rgba(26, 8, 11, 0.78));
+  pointer-events: none;
+}
+
+.cover-content {
+  position: relative;
+  z-index: 2;
+}
+
+.room-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(20, 28, 23, 0.22), rgba(20, 28, 23, 0.48));
+  pointer-events: none;
+}
+
+.room-stage .hotspot {
+  z-index: 2;
 }
 
 .eyebrow {
@@ -91,11 +128,36 @@ body {
 .paper-panel,
 .quiz-card,
 .letter-paper {
+  position: relative;
+  overflow: hidden;
   background: var(--paper);
   border: 2px solid var(--gold);
   border-radius: 14px;
   padding: 28px 22px;
   box-shadow: var(--shadow);
+}
+
+.letter-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.letter-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(246, 239, 226, 0.84);
+  pointer-events: none;
+}
+
+.letter-content {
+  position: relative;
+  z-index: 2;
 }
 
 .prologue-text {
@@ -189,17 +251,82 @@ body {
 }
 
 .quiz-illustration {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
   background: linear-gradient(135deg, #2d4237, #5c4332);
   border: 1.5px solid var(--gold);
   border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.quiz-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.quiz-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
   color: #f6efe2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.quiz-fallback-badge {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  border: 1px solid rgba(198, 159, 89, 0.55);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+.choice-btn.has-thumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding: 10px 12px;
+}
+
+.choice-thumb-wrap {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(198, 159, 89, 0.65);
+  background: linear-gradient(135deg, #2d4237, #5c4332);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.9rem;
-  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.choice-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.choice-thumb-mark {
+  font-size: 0.95rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.choice-label {
+  flex: 1;
+  min-width: 0;
 }
 
 .quiz-question {
@@ -262,10 +389,43 @@ body {
 }
 
 .gift-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
   background: rgba(198, 159, 89, 0.14);
   border-left: 3px solid var(--gold);
   padding: 12px 14px;
   margin: 18px 0;
+}
+
+.gift-thumb-wrap {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 159, 89, 0.7);
+  background: linear-gradient(135deg, #2d4237, #5c4332);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gift-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gift-mark {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.gift-text {
+  flex: 1;
+  min-width: 0;
 }
 
 .gift-label {
