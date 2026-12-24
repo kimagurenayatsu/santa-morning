@@ -48,8 +48,9 @@ function applyImageWithFallback(imgEl, candidates, onDone) {
 }
 
 function initSceneImages() {
-  applyImageWithFallback($("cover-bg"), SCENE_IMAGES.cover);
-  applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
+  // 表紙と部屋はHTML側にsrcを持たせているので、未設定のときだけJSで読み込む
+  if (!$("cover-bg").getAttribute("src")) applyImageWithFallback($("cover-bg"), SCENE_IMAGES.cover);
+  if (!$("room-bg").getAttribute("src")) applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
 }
 
 const state = {
