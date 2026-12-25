@@ -577,7 +577,7 @@ async function drawShareCanvas() {
   ctx.textAlign = "center";
   ctx.fillStyle = "#6b584b";
   ctx.font = "22px serif";
-  ctx.fillText(window.location.href, 540, 1285);
+  ctx.fillText(shareUrl(), 540, 1285);
 
   return canvas;
 }
@@ -605,6 +605,11 @@ async function saveShareImage() {
   $("img-modal").classList.remove("hidden");
 }
 
+// シェア用のアドレス（?ref=x などの計測用の目印は付けない）
+function shareUrl() {
+  return window.location.origin + window.location.pathname;
+}
+
 async function shareImage() {
   let canvas;
   try {
@@ -615,7 +620,7 @@ async function shareImage() {
   const mode = document.querySelector('input[name="shareMode"]:checked').value;
   const text = (mode === "full"
     ? "『サンタさんが来た朝』で、自分だけの手紙が届いたよ。"
-    : "今朝、サンタさんが来た！") + "\n" + window.location.href;
+    : "今朝、サンタさんが来た！") + "\n" + shareUrl();
 
   canvas.toBlob(async (blob) => {
     if (!blob) {
