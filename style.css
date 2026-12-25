@@ -388,7 +388,7 @@ body {
 }
 
 .quiz-question {
-  font-size: 1.12rem;
+  font-size: 1.02rem;
   line-height: 1.6;
   margin: 0 0 16px;
   text-align: center;
@@ -616,4 +616,89 @@ body {
   display: block;
   margin-bottom: 16px;
   -webkit-touch-callout: default;
+}
+
+/* コース選び（小さな本 / 大きな本） */
+.book-choice-title {
+  margin: 0 0 12px;
+  color: #f6efe2;
+}
+
+.book-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.book {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 0 6%;
+  font-family: inherit;
+  color: #fff6e5;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  border: none;
+  background: center / 100% 100% no-repeat;
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.4));
+}
+
+.book-small {
+  width: 124px;
+  aspect-ratio: 363 / 530;
+  background-color: transparent;
+  background-image: url("assets/books/book-small.webp");
+}
+
+.book-large {
+  width: 162px;
+  aspect-ratio: 421 / 599;
+  background-color: transparent;
+  background-image: url("assets/books/book-large.webp");
+}
+
+.book:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@font-face {
+  font-family: "BookTitle";
+  src: url("assets/fonts/book-title.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.book-name {
+  font-family: "BookTitle", "Hiragino Mincho ProN", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #f3dca0;
+  white-space: nowrap;
+}
+
+.book-name::after {
+  content: "✦";
+  display: block;
+  font-size: 0.6rem;
+  line-height: 1.8;
+}
+
+.book-info {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.book-small .book-name {
+  font-size: 1.02rem;
+  letter-spacing: 0.04em;
+}
+
+.book-small {
+  padding-left: 4%;
 }

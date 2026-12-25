@@ -73,16 +73,28 @@
       </div>
 
       <div class="room-footer">
-        <button id="btn-start-quiz" class="btn-primary" disabled>ここにする</button>
+        <div id="book-choice" class="book-choice">
+          <p class="book-choice-title">どちらの本を開く？</p>
+          <div class="book-row">
+            <button class="btn-course book book-small" data-count="8" disabled>
+              <span class="book-name">小さな本</span>
+              <span class="book-info">8問<br />約2分</span>
+            </button>
+            <button class="btn-course book book-large" data-count="16" disabled>
+              <span class="book-name">大きな本</span>
+              <span class="book-info">16問<br />約4分</span>
+            </button>
+          </div>
+        </div>
         <button id="btn-open-gift" class="btn-gold hidden">プレゼントを開ける</button>
       </div>
     </section>
 
-    <!-- ④ 質問画面（16問） -->
+    <!-- ④ 質問画面（8問 / 16問） -->
     <section id="screen-quiz" class="screen">
       <header class="quiz-header">
         <div class="quiz-progress">
-          <span id="quiz-count">1 / 16</span>
+          <span id="quiz-count">1 / 8</span>
         </div>
         <div class="tree-progress" aria-label="ツリーの飾り">
           <span class="tree-icon">🎄</span>

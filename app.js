@@ -173,7 +173,7 @@ function bindEvents() {
       document.querySelectorAll(".spot-dot").forEach((d) =>
         d.classList.toggle("selected", d.dataset.place === state.selectedPlace)
       );
-      $("btn-start-quiz").disabled = false;
+      document.querySelectorAll(".btn-course").forEach((b) => (b.disabled = false));
     });
   });
 
@@ -191,7 +191,9 @@ function bindEvents() {
   });
 
   // 質問スタート
-  $("btn-start-quiz").addEventListener("click", startQuiz);
+  document.querySelectorAll(".btn-course").forEach((b) =>
+    b.addEventListener("click", () => startQuiz(Number(b.dataset.count)))
+  );
 
   // プレゼント開封 -> 手紙
   $("btn-open-gift").addEventListener("click", () => {
@@ -215,12 +217,12 @@ function bindEvents() {
   });
 }
 
-function startQuiz() {
+function startQuiz(count) {
   const fantasy = shuffle(state.questionsData.filter((q) => q.category === "fantasy"));
   const daily = shuffle(state.questionsData.filter((q) => q.category === "daily"));
 
-  // 100問揃ったときは物語8問 + 日常8問の計16問。サンプル時はある分だけで動かす
-  const selected = [...fantasy.slice(0, 8), ...daily.slice(0, 8)];
+  // 100問揃ったときは選んだコースの問題数を、物語と日常で半分ずつ。サンプル時はある分だけで動かす
+  const selected = [...fantasy.slice(0, count / 2), ...daily.slice(0, count / 2)];
   state.quizList = shuffle(selected);
   state.currentIndex = 0;
   state.scores = { akari: 0, shin: 0, tsubasa: 0, yohaku: 0, inori: 0 };
@@ -382,7 +384,7 @@ function finishQuizAndReturnToRoom() {
 
   $("room-title").textContent = "おかえりなさい。";
   $("room-subtitle").textContent = `${PLACE_LABELS[state.selectedPlace]}に、プレゼントが届いているよ。`;
-  $("btn-start-quiz").classList.add("hidden");
+  $("book-choice").classList.add("hidden");
   $("btn-open-gift").classList.remove("hidden");
 
   // 帰還後は、選んだ場所だけを表示して押せるようにする
@@ -638,8 +640,8 @@ function resetGame() {
   applyImageWithFallback($("room-bg"), SCENE_IMAGES.room);
   $("room-title").textContent = "どこにプレゼントを置いてほしい？";
   $("room-subtitle").textContent = "好きな場所をひとつタッチしてね";
-  $("btn-start-quiz").classList.remove("hidden");
-  $("btn-start-quiz").disabled = true;
+  $("book-choice").classList.remove("hidden");
+  document.querySelectorAll(".btn-course").forEach((b) => (b.disabled = true));
   $("btn-open-gift").classList.add("hidden");
   document.querySelectorAll(".hotspot").forEach((h) => h.classList.remove("selected", "has-gift", "hidden"));
   document.querySelectorAll(".spot-dot").forEach((d) => d.classList.remove("selected", "hidden"));
