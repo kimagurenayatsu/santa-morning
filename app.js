@@ -198,6 +198,8 @@ function bindEvents() {
   // プレゼント開封 -> 手紙
   $("btn-open-gift").addEventListener("click", () => {
     renderLetter();
+    const total = state.quizList.length;
+    countEvent(`letter-${total}`, `${total}問の手紙を読んだ`);
     showScreen("screen-letter");
   });
 
@@ -217,7 +219,15 @@ function bindEvents() {
   });
 }
 
+// 本を開いた数・手紙まで読んだ数を数える（計測が読み込めなくても遊べる）
+function countEvent(name, title) {
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({ path: name, title: title, event: true });
+  }
+}
+
 function startQuiz(count) {
+  countEvent(`start-${count}`, `${count}問の本を開いた`);
   const fantasy = shuffle(state.questionsData.filter((q) => q.category === "fantasy"));
   const daily = shuffle(state.questionsData.filter((q) => q.category === "daily"));
 
